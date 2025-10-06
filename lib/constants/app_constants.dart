@@ -11,12 +11,18 @@ class ColorConstants {
   );
 }
 
-class AppConstants{
+class AssetsConstants{
   // for hiding the original path and image location
    static const String _baseImagePath = "assets/images";
    static const String _baseIconPath ="assets/icons";
    // for specifying the image
     static const String backgroundImage ="$_baseIconPath/logo.png";
-    static const String loginImage ="$_baseImagePath/loginprovider.png";
+    static const String firstDice ="$_baseImagePath/dice1.png";
+    static const String secondDice ="$_baseImagePath/dice2.png";
+    static const String thirdDice ="$_baseImagePath/dice3.png";
+    static const String fourthDice ="$_baseImagePath/dice4.png";
+    static const String fifthDice ="$_baseImagePath/dice5.png";
+    static const String sixthDice="$_baseImagePath/dice6.png";
+
 }
 
