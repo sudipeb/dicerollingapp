@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:rolldice/constants/app_constants.dart';
+import 'package:rolldice/dice_roller.dart';
 import 'package:rolldice/styled_text.dart';
 
 void main() {
@@ -41,14 +42,6 @@ class GradientContainer extends StatefulWidget {
 }
 
 class _GradientContainerState extends State<GradientContainer> {
-  var activedice = AssetsConstants.firstDice;
-
-  void rolldice() {
-    //onpressed logic here
-    var activedice = AssetsConstants.fourthDice;
-    print("changing the image");
-  }
-
   @override
   Widget build(context) {
     return Container(
@@ -59,23 +52,7 @@ class _GradientContainerState extends State<GradientContainer> {
           end: endalignment,
         ),
       ),
-      child: Center(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Image.asset(AssetsConstants.firstDice),
-            SizedBox(height: 10),
-            TextButton(
-              style: TextButton.styleFrom(
-                foregroundColor: Colors.white,
-                textStyle: TextStyle(fontSize: 28),
-              ),
-              onPressed: rolldice,
-              child: const Text("Roll the Dice"),
-            ),
-          ],
-        ),
-      ),
+      child: Center(child: DiceRoller()),
     );
   }
 }
